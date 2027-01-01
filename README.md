@@ -622,10 +622,10 @@ All values are percentages.
 
 | Method | Micro Top-1 | Macro Top-1 | Micro Top-5 | Macro Top-5 | Micro Top-10 | Macro Top-10 | Micro MRR | Macro MRR |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Min2 Raw | 63.47 | **57.63** | 85.81 | 80.55 | 92.81 | 87.38 | 73.34 | 67.75 |
+| Min2 Raw | **63.47** | **57.63** | 85.81 | 80.55 | 92.81 | 87.38 | **73.34** | **67.75** |
 | Min2 Refined | 63.28 | 57.40 | 85.91 | 80.12 | **93.29** | **88.80** | 73.09 | 67.61 |
 | Min3 Raw | 61.84 | 56.20 | **86.77** | **82.99** | 92.43 | 88.46 | 72.59 | **67.75** |
-| Min3 Refined | 62.61 | 54.84 | 86.19 | 81.99 | 92.43 | 88.38 | **73.14** | 66.86 |
+| Min3 Refined | 62.61 | 54.84 | 86.19 | 81.99 | 92.43 | 88.38 | 73.14 | 66.86 |
 | Complete Raw | 60.12 | 54.15 | 84.37 | 79.43 | 91.37 | 85.63 | 70.77 | 65.24 |
 | Complete Refined | 62.42 | 55.51 | 83.80 | 78.83 | 91.37 | 85.36 | 72.17 | 66.06 |
 
@@ -647,9 +647,9 @@ All values are percentages.
 | Method | Image mAP Micro | Image mAP Macro | Identity OVR AUC Macro | Identity OVR AUC Micro | Pairwise Verification AUC |
 |---|---:|---:|---:|---:|---:|
 | Min2 Raw | 23.22 | 26.69 | 94.50 | 95.65 | 73.31 |
-| Min2 Refined | 25.00 | 28.63 | 95.72 | 96.85 | 75.33 |
+| Min2 Refined | **25.00** | 28.63 | 95.72 | 96.85 | **75.33** |
 | Min3 Raw | 23.30 | 27.91 | 94.33 | 95.79 | 73.34 |
-| Min3 Refined | 24.92 | **28.85** | 95.76 | **96.87** | 75.12 |
+| Min3 Refined | 24.92 | **28.85** | **95.76** | **96.87** | 75.12 |
 | Complete Raw | 22.71 | 26.15 | 92.99 | 95.03 | 74.08 |
 | Complete Refined | 24.14 | 27.53 | 94.66 | 96.30 | 74.47 |
 
@@ -1054,7 +1054,7 @@ The research uses several complementary metrics.
 
 ### Micro and Macro Metrics
 
-**Micro metrics** aggregate over individual query photographs. Identities with more query photographs consequently contribute more to the metric.
+**Micro metrics** aggregate over individual query photographs. Identities with more query images consequently contribute more to the metric.
 
 **Macro metrics** calculate the metric for each identity first and then average across identities.
 
@@ -1202,30 +1202,11 @@ These limitations must remain visible when interpreting the results and preparin
 
 ---
 
-# 📝 23. Publication and Research Ethics
 
-The repository supports academic research into wildlife individual re-identification.
-
-Any scientific publication based on these experiments should:
-
-1. Cite the original LILA BC dataset and relevant underlying photo-identification work.
-2. Clearly describe all dataset-inclusion conditions.
-3. Report the identity-disjoint evaluation protocol.
-4. Distinguish closed-set retrieval from open-set recognition.
-5. Report macro and micro metrics separately.
-6. Disclose the post-hoc nature of the matched test comparison.
-7. Document the limitations of encounter-level independence and single-seed training.
-8. Avoid claiming direct conservation or population-estimation outcomes that were not experimentally evaluated.
-
-Dataset licensing and repository software licensing are separate matters.
-
-The LILA BC dataset is distributed under the Community Data License Agreement (permissive variant). Users should consult the original dataset documentation for the applicable terms.
-
-The software license for this repository is governed separately by the repository's `LICENSE` file.
 
 ---
 
-# 🤝 24. Acknowledgements
+# 🤝 23. Acknowledgements
 
 We acknowledge the contributors to the LILA BC Whale Shark ID dataset, including the researchers, wildlife observers, tourism operators and citizen-science contributors whose photographic records support whale shark research.
 
