@@ -14,6 +14,20 @@
   <b>Artificial Intelligence × Computer Vision × Marine Biology × Wildlife Conservation</b>
 </p>
 
+<p align="center">
+  <img
+    src="Diagrams/Whale shark.jpg"
+    alt="Whale shark underwater"
+    width="800"
+  />
+  <br/>
+  <em>
+    Whale shark (Rhincodon typus) — A natural
+    individual-identification subject through distinctive
+    body spot patterns.
+  </em>
+</p>
+
 ---
 
 ## 📌 Project Overview
